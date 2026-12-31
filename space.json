@@ -1,0 +1,8 @@
+{
+  "description": "A workflow board for recreating viral AI short videos: Gemini breakdown, 15-second storyboard segments, and Doubao Seedance free daily generation tracking.",
+  "entry": "client/dist/index.html",
+  "name": "爆款复刻流水线",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "bao-kuan-fu-ke-liu-shui-xian"
+}
